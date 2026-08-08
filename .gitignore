@@ -1,0 +1,28 @@
+# Environments and Secrets
+.env
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyTorch / Hugging Face Checkpoints & Weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.msgpack
+*.h5
+*.ot
+
+# Ignore the heavy training output folders, but NOT the results folder itself
+results/tmp/
+results/finetune_test/
+checkpoint-*/
+
+# OS generated files
+.DS_Store
+Thumbs.db
